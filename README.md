@@ -1,6 +1,8 @@
-# MAX 2.0.0
+# 全量覆写脚本
 
 给 Clash Verge Rev 与 Mihomo 使用的单文件分流脚本。平时只改「节点选择」。想让 AI 或某个视频应用单独使用一条线路时，再去它自己的策略组里选。界面使用文字，不依赖图标仓库。
+
+远程拉取链接：https://raw.githubusercontent.com/Alexuto/Clash-JS/refs/heads/main/%E5%85%A8%E9%87%8F%E8%84%9A%E6%9C%AC.js
 
 ## 第一次使用
 
