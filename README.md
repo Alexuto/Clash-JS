@@ -4,18 +4,9 @@
 
 [查看脚本](./全量脚本.js) · [快速开始](#快速开始) · [常用设置](#常用设置) · [常见问题](#常见问题)
 
-![FlClash 列表视图的纯图标样式，展示应用、地区和低倍率分组](./assets/flclash-proxy-groups-plain.png)
+![FlClash 列表视图的纯图标样式，展示应用、地区和低倍率分组](./assets/flclash-proxy-groups.png)
 
 *FlClash 实机截图 · 纯图标。组名下方显示当前选择。图中各应用跟随「节点选择」，由「自动优选」挑选线路。*
-
-<details>
-<summary>对比「色块」样式</summary>
-
-![FlClash 列表视图的色块样式，每个图标外侧带有浅色圆角底框](./assets/flclash-proxy-groups.png)
-
-两张截图使用相同的彩色图标。在 FlClash 的「图标样式」中切换「纯图标」和「色块」即可，无需修改脚本。
-
-</details>
 
 ## 快速开始
 
